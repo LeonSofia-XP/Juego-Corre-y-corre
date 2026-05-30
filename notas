@@ -1,0 +1,14 @@
+Hola yo del futuro, cualquier cosa que aprendas anotala aca,
+por si quieres ir ma rapido iendo lo que aprendiste en vez de ir
+en de comentario en comentario, aca las tenes de una :P
+
+
+compilar en C++
+
+
+instale
+sudo pacman -S gdb cmake clang
+
+gdb : por si el programa falla
+cmake : si el programa se hace mas grande
+clang : es como g++  pero mejora la correccion de errores
